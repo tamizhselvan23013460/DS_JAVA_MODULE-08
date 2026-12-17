@@ -11,9 +11,9 @@ To write a Java program that fills the first 10 elements of an array with a cons
 ## Program:
 ```
 /*
-Program to FILL the first 10 elements of an array with a constant value using the Arrays.fill() method.
-Developed by: Rubasri R
-RegisterNumber:  212224240139
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 ```
 ```java
