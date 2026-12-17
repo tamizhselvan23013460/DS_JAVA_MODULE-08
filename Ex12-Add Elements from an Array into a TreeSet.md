@@ -13,9 +13,9 @@ To write a Java program that adds elements from an array into a TreeSet and disp
 ## Program:
 ```
 /*
-Program that adds elements from an array into a TreeSet and displays the elements in sorted order.
-Developed by: Rubasri R
-RegisterNumber:  212224240139
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 ```
 ```java
