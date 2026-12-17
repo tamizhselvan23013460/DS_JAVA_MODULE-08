@@ -14,9 +14,9 @@ To write a Java program that checks whether a given value exists in a TreeMap.
 ## Program:
 ```
 /*
-Program to checks whether a given value exists in a TreeMap.
-Developed by: Rubasri R
-RegisterNumber:  212224240139
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 ```
 ```java
