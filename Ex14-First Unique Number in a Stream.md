@@ -17,9 +17,9 @@ To implement a program that tracks the first unique (non-repeating) number in a 
 ## Program:
 ```
 /*
-Program to tracks the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
-Developed by: Rubasri R
-RegisterNumber:  212224240139
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 ```
 ```java
